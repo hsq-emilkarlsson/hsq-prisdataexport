@@ -1,0 +1,18 @@
+# Data och konfiguration
+data/
+Market_*/
+.env
+sources.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store

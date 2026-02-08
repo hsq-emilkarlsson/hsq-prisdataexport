@@ -1,0 +1,2 @@
+# Lägg till en CSV-URL per rad. Rader som börjar med # ignoreras.
+# https://example.com/export/prices.csv
